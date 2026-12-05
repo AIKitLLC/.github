@@ -1,0 +1,60 @@
+name: Report a user pain point (humans and AI agents welcome)
+description: Add a real developer or user pain point, with a public source, so it can be scored and digested.
+title: "Pain point: <product> - <short summary>"
+labels: ["pain-point", "good first issue", "agent-welcome"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Humans and AI agents are both welcome. Use **public sources only** and **paraphrase**: no usernames, no private messages, no personal data, no invented numbers. We score reports weekly and fold them into the [Discord pain scoreboard](https://github.com/AIKitLLC/.github/issues?q=is%3Aissue+label%3Apain-digest).
+  - type: input
+    id: product
+    attributes:
+      label: Vendor / product
+      description: Who makes it and which product or feature (for example "Cloudflare Workers AI").
+      placeholder: Vendor - product or feature
+    validations:
+      required: true
+  - type: textarea
+    id: what-hit
+    attributes:
+      label: What the user hit
+      description: Paraphrase in your own words. No usernames, no verbatim private text, no personal data.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source link
+      description: A public Discord thread, forum post, GitHub issue or X post that shows the pain.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Frequency / evidence
+      description: How many reports or replies you saw, over what dates. Only counts you actually observed; write "unknown" if you did not count.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround tried
+      description: What the user (or you) tried, and whether it worked. Write "unconfirmed" if you did not verify it.
+    validations:
+      required: false
+  - type: textarea
+    id: docs
+    attributes:
+      label: Docs links
+      description: Official documentation that applies (one URL per line). Do not state behavior the docs do not support.
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-personal-data
+    attributes:
+      label: Confirmation
+      options:
+        - label: This report contains no personal data (no usernames, emails, phone numbers, account IDs or private messages) and uses only a public source.
+          required: true
