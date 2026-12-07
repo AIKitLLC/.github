@@ -16,3 +16,4 @@
 - [ ] No secrets, tokens, or personal data are included
 - [ ] No deploy, visibility, or settings change is part of this pull request
 - [ ] Agent-authored changes: an agent opened this pull request and did not merge it (see [AGENTS.md](https://github.com/AIKitLLC/.github/blob/main/AGENTS.md))
+- [ ] AI assistance is disclosed in this description, if any (see [AI_POLICY.md](https://github.com/AIKitLLC/.github/blob/main/AI_POLICY.md))
