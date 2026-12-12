@@ -1,21 +1,23 @@
-# AI Kit
+# AI Kit LLC
 
-AI Kit builds tools on Cloudflare Workers: edge APIs and admin templates.
+Open-source developer tools for public data, agent interfaces, and Cloudflare apps.
 
-## Projects
+## Try a project
 
-| Repository | What it does | License |
-|---|---|---|
-| [nhtsa-edge-api](https://github.com/AIKitLLC/nhtsa-edge-api) | Offline [VIN](https://en.wikipedia.org/wiki/Vehicle_identification_number) decoder that runs inside a Cloudflare Worker, built from [NHTSA](https://www.nhtsa.gov/)'s public [vPIC](https://vpic.nhtsa.dot.gov/) data and verified against NHTSA's own [SQL](https://developer.mozilla.org/en-US/docs/Glossary/SQL). Live at [data.ai-kit.net](https://data.ai-kit.net). | MIT |
-| [cloudflare-admin-template](https://github.com/AIKitLLC/cloudflare-admin-template) | Back-office starter on Cloudflare: Payload [CMS](https://developer.mozilla.org/en-US/docs/Glossary/CMS) v3, Next.js, Cloudflare D1 ([SQLite](https://www.sqlite.org/about.html)) and R2 storage. | MIT |
+| I want to… | Start here |
+|---|---|
+| Decode a vehicle identification number | [AI Kit Data quickstart](https://github.com/AIKitLLC/nhtsa-edge-api#quickstart). Decode a sample VIN with a JSON API backed by NHTSA vPIC data. |
+| Give an agent an editable form | [AGUL demo walkthrough](https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL/blob/main/apps/demo/src/genui/README.md). See an OpenAPI operation rendered as a React form a user can edit and confirm. The walkthrough uses mock actions. |
+| Run an analytical query in WebAssembly | [rul-sqlite](https://github.com/AIKitLLC/rul-sqlite). Start with the preset queries and compare their results with the JavaScript reference. |
+| Build an admin for a Workers app | [Cloudflare Admin Template](https://github.com/AIKitLLC/cloudflare-admin-template#3-local-development). Start with Payload CMS, Next.js, D1, and R2. Run locally before provisioning a Worker. |
+| Search GitHub issues and PRs locally | [GitHub Assets Indexer](https://github.com/AIKitLLC/github-assets-indexer). Index issues, pull requests, and reviews in SQLite, then search the local index. |
 
-## How we build
+## Contribute
 
-- TypeScript on Cloudflare Workers, with D1 and R2.
-- Both repositories run automated CI checks on pull requests and on pushes to the main branch. vPIC data refreshes for nhtsa-edge-api run through an automated workflow.
+Open an issue in the relevant repository. For a bug report, include the command or demo step, what you expected, and what happened. Use sample inputs rather than customer data.
 
-## Contact
+### Report developer friction
 
-Open an issue in the relevant repository.
+[Share a public, source-linked report](https://github.com/AIKitLLC/.github/issues/12) about a workflow that blocked you. Include what happened, what you tried, and what the official docs say. Leave out usernames, secrets, and private details.
 
-Not affiliated with Cloudflare.
+Looking for the EmDash plugin studio? Visit [AIKit for EmDash](https://ai-kit.net/).
