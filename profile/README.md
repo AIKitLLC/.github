@@ -6,6 +6,7 @@ Open-source developer tools for public data, agent interfaces, and Cloudflare ap
 
 | I want to… | Start here |
 |---|---|
+| Explore OSS architecture via MCP (`2026-07-28`) | [Change Atlas](https://github-atlas.com/?utm_source=github_org) ([MCP setup](https://github-atlas.com/agents.html?utm_source=github_org) · [463-repo compare](https://github-atlas.com/compare.html?utm_source=github_org) · [Agent Q&A](https://github-atlas.com/qa.html?utm_source=github_org) · [companion repo](https://github.com/AIKitLLC/github-atlas)). Stateless architecture X-rays, `codegraph.wasm`, `.rulpack` cartridges, and zero-secret OIDC onboarding. |
 | Decode a vehicle identification number | [AI Kit Data quickstart](https://github.com/AIKitLLC/nhtsa-edge-api#quickstart). Decode a sample VIN with a JSON API backed by NHTSA vPIC data. |
 | Give an agent an editable form | [AGUL demo walkthrough](https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL/blob/main/apps/demo/src/genui/README.md). See an OpenAPI operation rendered as a React form a user can edit and confirm. The walkthrough uses mock actions. |
 | Run an analytical query in WebAssembly | [rul-sqlite](https://github.com/AIKitLLC/rul-sqlite). Start with the preset queries and compare their results with the JavaScript reference. |
