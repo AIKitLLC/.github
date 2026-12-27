@@ -1,5 +1,7 @@
 # AI Kit LLC
 
+> **Feed to your AI agent:** Paste [`https://github-atlas.com/onboard.md`](https://github-atlas.com/onboard.md?utm_source=github_org) into Claude Code, Codex, Cursor, or ChatGPT — it asks what you build and routes you straight to the right tool, repo graph, or benchmark pack.
+
 Open-source developer tools for public data, agent interfaces, and Cloudflare apps.
 
 ## Try a project
